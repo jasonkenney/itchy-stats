@@ -250093,16 +250093,16 @@
     },
     {
       "date": "2026-12-16",
-      "fetched_at": "2026-12-16T01:41:21.745Z",
+      "fetched_at": "2026-12-16T16:25:40.368Z",
       "user": {
         "cover_url": "https://img.itch.zone/aW1nLzIwNDg0MjYyLmpwZWc=/100x100%23c/3oyRba.jpeg",
-        "url": "https://serialprizes.itch.io",
-        "id": 5747764,
-        "press_user": false,
-        "display_name": "Serial Prizes",
-        "gamer": true,
         "developer": true,
-        "username": "serialprizes"
+        "press_user": false,
+        "username": "serialprizes",
+        "id": 5747764,
+        "url": "https://serialprizes.itch.io",
+        "display_name": "Serial Prizes",
+        "gamer": true
       },
       "games": [
         {
@@ -250125,8 +250125,8 @@
           "purchases_count": 2,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$3.50",
+              "currency": "USD",
               "amount": 350
             }
           ]
@@ -250151,8 +250151,8 @@
           "purchases_count": 2,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$4.00",
+              "currency": "USD",
               "amount": 400
             }
           ]
@@ -250197,8 +250197,8 @@
           "purchases_count": 5,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$11.00",
+              "currency": "USD",
               "amount": 1100
             }
           ]
@@ -250238,13 +250238,13 @@
           "p_osx": false,
           "p_linux": false,
           "p_android": false,
-          "views_count": 20899,
-          "downloads_count": 7254,
+          "views_count": 20904,
+          "downloads_count": 7259,
           "purchases_count": 62,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$157.23",
+              "currency": "USD",
               "amount": 15723
             }
           ]
@@ -250269,8 +250269,8 @@
           "purchases_count": 4,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$19.00",
+              "currency": "USD",
               "amount": 1900
             }
           ]
@@ -250295,8 +250295,8 @@
           "purchases_count": 4,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$10.00",
+              "currency": "USD",
               "amount": 1000
             }
           ]
@@ -250340,8 +250340,8 @@
           "purchases_count": 1,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$2.00",
+              "currency": "USD",
               "amount": 200
             }
           ]
@@ -250366,8 +250366,8 @@
           "purchases_count": 4,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$8.00",
+              "currency": "USD",
               "amount": 800
             }
           ]
@@ -250392,8 +250392,8 @@
           "purchases_count": 1,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$2.00",
+              "currency": "USD",
               "amount": 200
             }
           ]
@@ -250418,8 +250418,8 @@
           "purchases_count": 4,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$12.00",
+              "currency": "USD",
               "amount": 1200
             }
           ]
@@ -250459,13 +250459,13 @@
           "p_osx": false,
           "p_linux": false,
           "p_android": false,
-          "views_count": 989,
+          "views_count": 993,
           "downloads_count": 369,
           "purchases_count": 2,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$4.00",
+              "currency": "USD",
               "amount": 400
             }
           ]
@@ -250485,13 +250485,13 @@
           "p_osx": false,
           "p_linux": false,
           "p_android": false,
-          "views_count": 2355,
+          "views_count": 2356,
           "downloads_count": 701,
           "purchases_count": 21,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$47.00",
+              "currency": "USD",
               "amount": 4700
             }
           ]
@@ -250511,13 +250511,13 @@
           "p_osx": false,
           "p_linux": false,
           "p_android": false,
-          "views_count": 952,
+          "views_count": 953,
           "downloads_count": 232,
           "purchases_count": 1,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$2.00",
+              "currency": "USD",
               "amount": 200
             }
           ]
@@ -250537,13 +250537,13 @@
           "p_osx": false,
           "p_linux": false,
           "p_android": false,
-          "views_count": 1675,
-          "downloads_count": 857,
+          "views_count": 1677,
+          "downloads_count": 858,
           "purchases_count": 18,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$64.00",
+              "currency": "USD",
               "amount": 6400
             }
           ]
@@ -250568,8 +250568,8 @@
           "purchases_count": 15,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$58.00",
+              "currency": "USD",
               "amount": 5800
             }
           ]
@@ -250589,13 +250589,13 @@
           "p_osx": false,
           "p_linux": false,
           "p_android": false,
-          "views_count": 1611,
+          "views_count": 1612,
           "downloads_count": 536,
           "purchases_count": 11,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$25.00",
+              "currency": "USD",
               "amount": 2500
             }
           ]
@@ -250640,8 +250640,8 @@
           "purchases_count": 1,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$2.00",
+              "currency": "USD",
               "amount": 200
             }
           ]
@@ -250661,13 +250661,13 @@
           "p_osx": false,
           "p_linux": false,
           "p_android": false,
-          "views_count": 2719,
-          "downloads_count": 652,
+          "views_count": 2724,
+          "downloads_count": 653,
           "purchases_count": 6,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$11.00",
+              "currency": "USD",
               "amount": 1100
             }
           ]
@@ -250687,13 +250687,13 @@
           "p_osx": false,
           "p_linux": false,
           "p_android": false,
-          "views_count": 3862,
+          "views_count": 3863,
           "downloads_count": 943,
           "purchases_count": 20,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$25.00",
+              "currency": "USD",
               "amount": 2500
             }
           ]
@@ -250713,13 +250713,13 @@
           "p_osx": false,
           "p_linux": false,
           "p_android": false,
-          "views_count": 3509,
+          "views_count": 3511,
           "downloads_count": 1071,
           "purchases_count": 24,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$53.00",
+              "currency": "USD",
               "amount": 5300
             }
           ]
@@ -250739,13 +250739,13 @@
           "p_osx": false,
           "p_linux": false,
           "p_android": false,
-          "views_count": 1060,
+          "views_count": 1061,
           "downloads_count": 426,
           "purchases_count": 3,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$6.00",
+              "currency": "USD",
               "amount": 600
             }
           ]
@@ -250765,13 +250765,13 @@
           "p_osx": false,
           "p_linux": false,
           "p_android": false,
-          "views_count": 15892,
+          "views_count": 15896,
           "downloads_count": 5286,
           "purchases_count": 79,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$386.50",
+              "currency": "USD",
               "amount": 38650
             }
           ]
@@ -250791,13 +250791,13 @@
           "p_osx": false,
           "p_linux": false,
           "p_android": false,
-          "views_count": 3060,
+          "views_count": 3061,
           "downloads_count": 721,
           "purchases_count": 5,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$10.00",
+              "currency": "USD",
               "amount": 1000
             }
           ]
@@ -250837,13 +250837,13 @@
           "p_osx": false,
           "p_linux": false,
           "p_android": false,
-          "views_count": 2443,
+          "views_count": 2444,
           "downloads_count": 850,
           "purchases_count": 7,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$14.00",
+              "currency": "USD",
               "amount": 1400
             }
           ]
@@ -250863,13 +250863,13 @@
           "p_osx": false,
           "p_linux": false,
           "p_android": false,
-          "views_count": 1425,
+          "views_count": 1426,
           "downloads_count": 518,
           "purchases_count": 4,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$7.00",
+              "currency": "USD",
               "amount": 700
             }
           ]
@@ -250894,8 +250894,8 @@
           "purchases_count": 8,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$38.00",
+              "currency": "USD",
               "amount": 3800
             }
           ]
@@ -250915,13 +250915,13 @@
           "p_osx": false,
           "p_linux": false,
           "p_android": false,
-          "views_count": 3802,
-          "downloads_count": 1508,
+          "views_count": 3804,
+          "downloads_count": 1511,
           "purchases_count": 3,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$10.00",
+              "currency": "USD",
               "amount": 1000
             }
           ]
@@ -250941,13 +250941,13 @@
           "p_osx": false,
           "p_linux": false,
           "p_android": false,
-          "views_count": 2792,
+          "views_count": 2798,
           "downloads_count": 1489,
           "purchases_count": 33,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$92.00",
+              "currency": "USD",
               "amount": 9200
             }
           ]
@@ -250972,8 +250972,8 @@
           "purchases_count": 2,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$4.00",
+              "currency": "USD",
               "amount": 400
             }
           ]
@@ -250993,13 +250993,13 @@
           "p_osx": false,
           "p_linux": false,
           "p_android": false,
-          "views_count": 4405,
-          "downloads_count": 1564,
+          "views_count": 4409,
+          "downloads_count": 1565,
           "purchases_count": 9,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$18.00",
+              "currency": "USD",
               "amount": 1800
             }
           ]
@@ -251024,8 +251024,8 @@
           "purchases_count": 3,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$6.00",
+              "currency": "USD",
               "amount": 600
             }
           ]
@@ -251050,8 +251050,8 @@
           "purchases_count": 1,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$2.00",
+              "currency": "USD",
               "amount": 200
             }
           ]
@@ -251076,8 +251076,8 @@
           "purchases_count": 1,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$2.00",
+              "currency": "USD",
               "amount": 200
             }
           ]
@@ -251102,8 +251102,8 @@
           "purchases_count": 2,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$3.00",
+              "currency": "USD",
               "amount": 300
             }
           ]
@@ -251127,8 +251127,8 @@
           "purchases_count": 2,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$4.00",
+              "currency": "USD",
               "amount": 400
             }
           ]
@@ -251148,13 +251148,13 @@
           "p_osx": false,
           "p_linux": false,
           "p_android": false,
-          "views_count": 421,
+          "views_count": 424,
           "downloads_count": 85,
           "purchases_count": 1,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$2.00",
+              "currency": "USD",
               "amount": 200
             }
           ]
@@ -251198,8 +251198,8 @@
           "purchases_count": 2,
           "earnings": [
             {
-              "currency": "USD",
               "amount_formatted": "$7.00",
+              "currency": "USD",
               "amount": 700
             }
           ]
